@@ -4,7 +4,7 @@ const { resolveIosSigning } = require('./scripts/ios-signing');
 const iosSigning = resolveIosSigning(__dirname);
 
 const config: ExpoConfig = {
-  name: 'TalkToMe',
+  name: 'LGS Intercom',
   slug: 'talktome',
   version: process.env.TALKTOME_MOBILE_VERSION || '1.1.2',
   orientation: 'default',
@@ -21,7 +21,7 @@ const config: ExpoConfig = {
       'com.apple.security.application-groups': [iosSigning.appGroup],
     },
     infoPlist: {
-      CFBundleDisplayName: 'Talktome',
+      CFBundleDisplayName: 'LGS Intercom',
       ITSAppUsesNonExemptEncryption: false,
       NSMicrophoneUsageDescription:
         'Talktome uses the microphone so you can talk to other operators.',

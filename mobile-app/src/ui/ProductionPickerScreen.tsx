@@ -13,7 +13,7 @@ export function ProductionPickerScreen() {
 
   return (
     <View style={styles.screen}>
-      <Text style={styles.brand}>Talktome Login</Text>
+      <Text style={styles.brand}>LGS Intercom</Text>
       <Text style={styles.subtitle}>Choose a production</Text>
 
       <View style={styles.card}>

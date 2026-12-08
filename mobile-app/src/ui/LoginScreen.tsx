@@ -231,7 +231,7 @@ export function LoginScreen() {
               source={require('../../assets/talktome-mark.png')}
               style={[styles.brandIcon, compact && styles.brandIconCompact]}
             />
-            <Text style={[styles.brand, compact && styles.brandCompact]}>talktome</Text>
+            <Text style={[styles.brand, compact && styles.brandCompact]}>LGS Intercom</Text>
           </View>
           <Text style={[styles.subtitle, compact && styles.subtitleCompact]}>
             Connect with an operator account or a login link.
@@ -508,18 +508,18 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   brandIcon: {
-    width: 38,
-    height: 38,
-    borderRadius: 10,
+    width: 56,
+    height: 56,
+    borderRadius: 28,
   },
   brandIconCompact: {
-    width: 28,
-    height: 28,
-    borderRadius: 8,
+    width: 40,
+    height: 40,
+    borderRadius: 20,
   },
   brand: {
     color: colors.text,
-    fontSize: 34,
+    fontSize: 30,
     fontWeight: '700',
   },
   brandCompact: {

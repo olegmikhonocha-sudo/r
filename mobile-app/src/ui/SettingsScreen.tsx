@@ -867,8 +867,8 @@ function DebugSettingsPage() {
         <SettingsSection title="Battery">
           <SettingsActionRow label="Battery settings" onPress={() => void session.openBatteryEducation()} />
           <SettingsHint
-            full="Set TalkToMe to Unrestricted (Samsung: Device care) if the session dies after Home or screen-off. This does not promise every OEM."
-            compact="Set TalkToMe to Unrestricted if the session dies after Home."
+            full="Set LGS Intercom to Unrestricted (Samsung: Device care) if the session dies after Home or screen-off. This does not promise every OEM."
+            compact="Set LGS Intercom to Unrestricted if the session dies after Home."
           />
         </SettingsSection>
       ) : null}

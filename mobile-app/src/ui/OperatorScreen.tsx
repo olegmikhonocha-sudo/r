@@ -304,7 +304,7 @@ export function OperatorScreen() {
             >
               <View style={styles.nameRow}>
                 <Text style={[styles.name, compact && styles.nameCompact]} numberOfLines={1}>
-                  {store.identity?.name ?? 'talktome'}
+                  {store.identity?.name ?? 'LGS Intercom'}
                 </Text>
                 <ConnectionStatusBadge health={connection} compact={compact} />
                 {tallyLabel && tallyColor ? (

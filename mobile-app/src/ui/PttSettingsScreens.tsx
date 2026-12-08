@@ -61,7 +61,7 @@ export function PttDevicesPage({
           onPress={onAddDevice}
         />
         <SettingsHint
-          full="Pair speaker-mic audio (HFP/HSP) in system Bluetooth first. Add a device here to bind the PTT button: hold it until TalkToMe hears a known command. Catalog names are only a hint — unknown Zello BLE, Classic serial, USB-C, and rugged-phone keys still bind."
+          full="Pair speaker-mic audio (HFP/HSP) in system Bluetooth first. Add a device here to bind the PTT button: hold it until LGS Intercom hears a known command. Catalog names are only a hint — unknown Zello BLE, Classic serial, USB-C, and rugged-phone keys still bind."
           compact="Pair speaker-mic audio in system Bluetooth first. Hold PTT here to bind the button."
         />
       </SettingsSection>
@@ -81,7 +81,7 @@ export function PttDevicesPage({
           onPress={() => session.cycleBluetoothReleaseTimeout()}
         />
         <SettingsHint
-          full="If a PTT release is lost, TalkToMe closes the mic after this delay. Off never forces a release (disconnect still does). Tap to cycle 10s / 15s / 30s / 1 min / 2 min / Off."
+          full="If a PTT release is lost, LGS Intercom closes the mic after this delay. Off never forces a release (disconnect still does). Tap to cycle 10s / 15s / 30s / 1 min / 2 min / Off."
           compact="Closes the mic if a PTT release is lost. Tap to cycle timeout / Off."
         />
       </SettingsSection>
@@ -145,7 +145,7 @@ export function PttAddDevicePage({ onBound }: { onBound: () => void }) {
         </View>
         {listening ? (
           <SettingsHint
-            full="TalkToMe listens for Zello BLE notifies, Classic serial tokens, USB-C keycodes, and onboard rugged-phone keys (RG440, Sonim, Inrico, and anything that broadcasts Zello intents). Keep holding until the timer ends or the device appears."
+            full="LGS Intercom listens for Zello BLE notifies, Classic serial tokens, USB-C keycodes, and onboard rugged-phone keys (RG440, Sonim, Inrico, and anything that broadcasts Zello intents). Keep holding until the timer ends or the device appears."
             compact="Hold PTT until the timer ends or the device appears."
           />
         ) : (
@@ -204,7 +204,7 @@ export function PttDeviceDetailPage({
         <SettingsRow label="Status" value={describeBleDeviceStatus(live, binding)} />
         {binding.kind === 'onboard' ? (
           <SettingsHint
-            full="Phone keys stay available while TalkToMe is running, including with the screen off. On a RugGear RG440, set CustomKey to PTT so the side key broadcasts Zello intents."
+            full="Phone keys stay available while LGS Intercom is running, including with the screen off. On a RugGear RG440, set CustomKey to PTT so the side key broadcasts Zello intents."
             compact="Phone keys work with the screen off. On RG440 set CustomKey to PTT."
           />
         ) : connected ? (
