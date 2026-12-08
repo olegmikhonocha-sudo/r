@@ -22,7 +22,7 @@ const ADAPTIVE_ICON = `<?xml version="1.0" encoding="utf-8"?>
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
     <background android:drawable="@color/iconBackground"/>
     <foreground android:drawable="@drawable/ic_talktome_adaptive_foreground"/>
-    <monochrome android:drawable="@drawable/ic_talktome_adaptive_foreground"/>
+    <monochrome android:drawable="@drawable/ic_talktome_adaptive_monochrome"/>
 </adaptive-icon>
 `;
 

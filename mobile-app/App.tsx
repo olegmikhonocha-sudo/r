@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { ActivityIndicator, BackHandler, Linking, Platform, SafeAreaView, StyleSheet, Text, View, useColorScheme } from 'react-native';
 import {
   ScreenStack,
@@ -28,11 +28,14 @@ import { SessionSheet } from './src/ui/SettingsScreen';
 import { settingsPalette, settingsScheme } from './src/ui/settingsTheme';
 import { colors } from './src/ui/theme';
 import { requestKeyboardFocus } from './src/keyboard/focus';
+import { SplashVideo } from './src/ui/SplashVideo';
 
 export default function App() {
+  const [showSplash, setShowSplash] = useState(true);
   return (
     <SafeAreaProvider>
       <AppContent />
+      {showSplash ? <SplashVideo onFinish={() => setShowSplash(false)} /> : null}
     </SafeAreaProvider>
   );
 }

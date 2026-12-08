@@ -113,6 +113,7 @@ const config: ExpoConfig = {
         imageWidth: 200,
       },
     ],
+    'expo-video',
     './plugins/withTalkToMeSplash',
     './plugins/withTalkToMeAndroidIcons',
     './plugins/withTalkToMeAndroidR8',

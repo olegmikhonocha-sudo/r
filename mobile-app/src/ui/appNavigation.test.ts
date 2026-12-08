@@ -37,6 +37,7 @@ vi.mock('./OperatorScreen', () => ({ OperatorScreen: 'Operator' }));
 vi.mock('./PausedScreen', () => ({ PausedScreen: 'Paused' }));
 vi.mock('./ProductionPickerScreen', () => ({ ProductionPickerScreen: 'Productions' }));
 vi.mock('./SettingsScreen', () => ({ SessionSheet: 'Sheet' }));
+vi.mock('./SplashVideo', () => ({ SplashVideo: 'SplashVideo' }));
 vi.mock('./settingsTheme', () => ({ settingsPalette: () => ({sheet:'#111'}), settingsScheme: () => 'dark' }));
 
 import { AppContent } from '../../App';
